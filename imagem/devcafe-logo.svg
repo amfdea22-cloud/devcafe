@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 55 55" role="img" aria-labelledby="title">
+  <title id="title">Dev Café</title>
+  <rect width="55" height="55" rx="12" fill="#5A3219"/>
+  <path d="M12 19h25v16a10 10 0 0 1-10 10h-5a10 10 0 0 1-10-10V19Z" fill="#FFF3E5"/>
+  <path d="M37 23h3a7 7 0 0 1 0 14h-4" fill="none" stroke="#FFF3E5" stroke-width="4"/>
+  <path d="M19 15c-3-4 4-5 1-9M27 15c-3-4 4-5 1-9M35 15c-3-4 4-5 1-9" fill="none" stroke="#FFF3E5" stroke-width="2" stroke-linecap="round"/>
+  <rect x="17" y="27" width="15" height="10" rx="3" fill="#E04436"/>
+  <text x="24.5" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#FFFFFF">DEV</text>
+</svg>

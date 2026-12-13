@@ -4,43 +4,135 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dev Café</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .site-header {
+            margin: -8px -8px 0;
+            padding: 8px 16px;
+            background-color: #5a3219;
+            color: #fff;
+        }
+
+        .brand-logo {
+            display: block;
+            width: 210px;
+            height: 120px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        h1 {
+            display: flex;
+            justify-content: center;
+            margin-bottom: -25px;
+            line-height: 0;
+        }
+
+        .tagline {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 0;
+            text-align: center;
+        }
+
+        .menu-items {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu-items li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .menu-items li:not(:last-child) {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 12px;
+        }
+
+        .menu-items img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .site-footer {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            margin: 32px -8px -8px;
+            padding: 24px 16px;
+            background-color: #5a3219;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .site-footer section {
+            min-width: 0;
+        }
+
+        .site-footer h2 {
+            margin-top: 0;
+            font-size: 18px;
+        }
+
+        @media (max-width: 700px) {
+            .site-footer {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Dev Café <img src="imagem/logo.png" width="55" height="55" alt="Logo do Dev Café"></h1>
-    <p>Uma pausa para quem ama café e tecnologia.</p>
+    <header class="site-header">
+        <h1><img class="brand-logo" src="imagem/logo devcafe_branco.png" alt="Logo Dev Café branca com uma xícara e símbolos de programação"></h1>
+        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
+    </header>
     <br>
     <br>
     <hr>
 
     <h2>Nosso cardápio</h2>
-    <h3>Bebidas<img : src = "imagem/copocafe.jpg" width="55" height="35" alt="Copo de café"></h3>
-    <ul>
-        <li>C Puro (café expresso) - R$ 6,00</li>
-        <li>Python Cappuccino - R$ 12,00</li>
-        <li>Java Quente - R$ 14,00</li>
+    <h3>Bebidas</h3>
+    <ul class="menu-items">
+        <li><img src="imagem/C Puro (café expresso).png" alt="Café puro em uma xícara"><span>C Puro (café expresso) - R$ 6,00</span></li>
+        <li><img src="imagem/Python Cappuccino.png" alt="Cappuccino com símbolo Python"><span>Python Cappuccino - R$ 12,00</span></li>
+        <li><img src="imagem/Java quente.png" alt="Café com símbolo Java"><span>Java Quente - R$ 14,00</span></li>
     </ul>
-    <h3>Comidas  <img : src = "imagem/paodequeijo.png" width="35" height="25" alt="Pães de queijos em cesta"></h3>
-    <ul>
-        <li>Pão de Queijo - R$ 5,00</li>
-        <li>Croissant - R$ 10,00</li>
-        <li>Torta Salgada - R$ 9,00</li>
+    <h3>Comidas</h3>
+    <ul class="menu-items">
+        <li><img src="imagem/Gemini_Generated_Image_a05mmea05mmea05m (2).png" alt="Pães de queijo em uma cesta"><span>Pão de Queijo - R$ 5,00</span></li>
+        <li><img src="imagem/Croissant.png" alt="Croissant"><span>Croissant - R$ 10,00</span></li>
+        <li><img src="imagem/Torta Salgada.png" alt="Fatia de torta salgada"><span>Torta Salgada - R$ 9,00</span></li>
     </ul>
-    <h3>Sobremesas <img : src = "imagem/bolo.png" width="35" height="35" alt="Bolo pequeno caseiro"></h3>
-    <ul>
-        <li>Bolo Caseiro - R$ 8,00</li>
-        <li>Brownie - R$ 10,00</li>
-        <li>Cookies - R$ 9,00</li>
+    <h3>Sobremesas</h3>
+    <ul class="menu-items">
+        <li><img src="imagem/Torta.png" alt="Bolo de chocolate"><span>Bolo Caseiro - R$ 8,00</span></li>
+        <li><img src="imagem/Brownie.png" alt="Brownie de chocolate"><span>Brownie - R$ 10,00</span></li>
+        <li><img src="imagem/Cookies.png" alt="Cookies com gotas de chocolate"><span>Cookies - R$ 9,00</span></li>
     </ul>
     <br>
     <hr>
-    <h2>Sobre nós</h2>
-    <p>Somos uma cafeteria apaixonada por tecnologia</p>
-    <br>
-    <h2>Horário de funcionamento</h2>
-    <p>Segunda à Sabado, das 8h às 18h</p>
-    <br>
-    <h2>Contato</h2>
-    <p>Fone: <strong>81 99999-0000</strong></p>
-    <address>Rua Recife, 32, Recife, Pernambuco - Brasil</address>
+    <footer class="site-footer">
+        <section>
+            <h2>Sobre nós</h2>
+            <p>Somos uma cafeteria apaixonada por tecnologia</p>
+        </section>
+        <section>
+            <h2>Horário de atendimento</h2>
+            <p>Segunda a sábado, das 8h às 18h</p>
+        </section>
+        <section>
+            <h2>Contato</h2>
+            <p>Fone: <strong>81 99999-0000</strong></p>
+            <address>Rua Recife, 32, Recife, Pernambuco - Brasil</address>
+        </section>
+    </footer>
 </body>
 </html>
