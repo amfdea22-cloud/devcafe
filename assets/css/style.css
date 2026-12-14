@@ -108,6 +108,39 @@ main > section {
     margin: 32px 0;
 }
 
+#titulo-cardapio {
+    margin-bottom: 48px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #5a3219;
+}
+
+.product-category > h3 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    gap: 8px;
+    padding-bottom: 8px;
+}
+
+.product-category > h3::after {
+    position: absolute;
+    right: -12px;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background-color: #5a3219;
+    content: "";
+}
+
+.category-icon {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    color: #5a3219;
+}
+
 .product-category article {
     display: flex;
     align-items: center;
@@ -133,6 +166,7 @@ main > section {
     flex: 0 0 90px;
     width: 90px;
     height: 90px;
+    margin-left: 12px;
     border-radius: 8px;
     object-fit: cover;
     transition: filter 220ms ease, transform 220ms ease;
@@ -370,4 +404,5 @@ form button {
     .product-category article:hover img {
         transform: none;
     }
+
 }
