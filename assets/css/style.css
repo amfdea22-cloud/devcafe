@@ -70,7 +70,9 @@ samp {
 }
 
 .site-nav a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     padding: 10px 16px;
     border-radius: 6px;
     background-color: #3e2113;
@@ -112,6 +114,15 @@ main > section {
     gap: 16px;
     padding: 12px 0;
     font-weight: bold;
+    transition: background-color 220ms ease, box-shadow 220ms ease, color 220ms ease, transform 220ms ease;
+}
+
+.product-category article:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-radius: 8px;
+    background-color: #8b5e3c;
+    color: #fff;
+    box-shadow: 0 8px 20px rgb(62 33 19 / 22%);
 }
 
 .product-category article:not(:last-child) {
@@ -124,6 +135,46 @@ main > section {
     height: 90px;
     border-radius: 8px;
     object-fit: cover;
+    transition: filter 220ms ease, transform 220ms ease;
+}
+
+.product-category article:hover img {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 4px rgb(255 244 234 / 85%));
+}
+
+.product-category article:hover img[src$="espresso.png"] {
+    filter: invert(1) drop-shadow(0 0 4px rgb(255 244 234 / 85%));
+}
+
+.product-info {
+    box-sizing: border-box;
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 24px;
+    padding-right: 16px;
+}
+
+.product-info h4,
+.product-info p:first-of-type {
+    grid-column: 1;
+}
+
+.product-info h4 {
+    grid-row: 1;
+}
+
+.product-info p:first-of-type {
+    grid-row: 2;
+}
+
+.product-info p:last-of-type {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    justify-self: end;
+    white-space: nowrap;
 }
 
 .product-info h4,
@@ -231,13 +282,13 @@ form button {
 
 .site-footer {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
     margin-top: auto;
     padding: 24px max(16px, calc((100% - 960px) / 2));
     background-color: #5a3219;
     color: #fff;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 .site-footer section {
@@ -246,7 +297,7 @@ form button {
 
 .site-footer h2 {
     margin-top: 0;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 .footer-bottom {
@@ -261,6 +312,18 @@ form button {
 
 .footer-bottom p {
     margin: 0;
+}
+
+.footer-bottom a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.home-icon {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
 }
 
 @media (max-width: 700px) {
@@ -293,6 +356,18 @@ form button {
     }
 
     .home-hero:hover img {
+        transform: none;
+    }
+
+    .product-category article {
+        transition: none;
+    }
+
+    .product-category article:hover {
+        transform: none;
+    }
+
+    .product-category article:hover img {
         transform: none;
     }
 }
