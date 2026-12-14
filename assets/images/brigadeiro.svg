@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="240" viewBox="0 0 300 240" role="img" aria-labelledby="title">
+  <title id="title">Brigadeiro de chocolate com granulado</title>
+  <path d="M75 132h150l-18 83H93z" fill="#9b6548"/>
+  <path d="m88 145 22 70m12-70 12 70m12-70 12 70m12-70 12 70m12-70 12 70" stroke="#70452f" stroke-width="5"/>
+  <circle cx="150" cy="112" r="67" fill="#5a3219"/>
+  <g fill="#e1b081">
+    <rect x="114" y="69" width="10" height="4" rx="2" transform="rotate(25 114 69)"/>
+    <rect x="158" y="54" width="10" height="4" rx="2" transform="rotate(-20 158 54)"/>
+    <rect x="183" y="82" width="10" height="4" rx="2" transform="rotate(32 183 82)"/>
+    <rect x="126" y="103" width="10" height="4" rx="2" transform="rotate(-15 126 103)"/>
+    <rect x="160" y="98" width="10" height="4" rx="2" transform="rotate(20 160 98)"/>
+    <rect x="103" y="128" width="10" height="4" rx="2" transform="rotate(15 103 128)"/>
+    <rect x="145" y="137" width="10" height="4" rx="2" transform="rotate(-25 145 137)"/>
+    <rect x="181" y="121" width="10" height="4" rx="2" transform="rotate(10 181 121)"/>
+    <rect x="153" y="76" width="10" height="4" rx="2" transform="rotate(40 153 76)"/>
+  </g>
+</svg>

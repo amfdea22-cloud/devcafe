@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Dev Café</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- ETAPA 01: Estrutura semântica da página -->
+
+    <!-- ETAPA 02: Cabeçalho e navegação -->
+    <header id="inicio" class="site-header">
+        <h1 class="visually-hidden">Dev Café</h1>
+        <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
+        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="cardapio.html" aria-current="page">Cardápio</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ETAPA 04: Categorias e cards de produtos -->
+        <section id="cardapio" aria-labelledby="titulo-cardapio">
+            <h2 id="titulo-cardapio">Nosso cardápio</h2>
+
+            <section class="product-category" aria-labelledby="titulo-bebidas">
+                <h3 id="titulo-bebidas">Bebidas</h3>
+                <article>
+                    <img src="assets/images/espresso.jpg" width="150" alt="Xícara de café espresso recém-preparado">
+                    <div class="product-info">
+                        <h4>Espresso</h4>
+                        <p>Café intenso e aromático.</p>
+                        <p><strong>R$ 6,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/cappuccino.jpg" width="150" alt="Cappuccino cremoso com desenho na espuma">
+                    <div class="product-info">
+                        <h4>Cappuccino</h4>
+                        <p>Café com leite e espuma cremosa.</p>
+                        <p><strong>R$ 12,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/java-quente.jpg" width="150" alt="Xícara de café com símbolo da linguagem Java">
+                    <div class="product-info">
+                        <h4>Java Quente</h4>
+                        <p>Café quente para acompanhar sua pausa.</p>
+                        <p><strong>R$ 14,00</strong></p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="product-category" aria-labelledby="titulo-comidas-sobremesas">
+                <h3 id="titulo-comidas-sobremesas">Comidas e Sobremesas</h3>
+                <article>
+                    <img src="assets/images/pao-de-queijo.jpg" width="150" alt="Pães de queijo dourados servidos em uma cesta">
+                    <div class="product-info">
+                        <h4>Pão de Queijo</h4>
+                        <p>Pães de queijo quentinhos e macios.</p>
+                        <p><strong>R$ 5,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/croissant.jpg" width="150" alt="Croissant dourado e folhado">
+                    <div class="product-info">
+                        <h4>Croissant</h4>
+                        <p>Massa folhada, leve e crocante.</p>
+                        <p><strong>R$ 10,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/torta-salgada.jpg" width="150" alt="Fatia de torta salgada com recheio">
+                    <div class="product-info">
+                        <h4>Torta Salgada</h4>
+                        <p>Torta assada com recheio saboroso.</p>
+                        <p><strong>R$ 9,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/bolo-caseiro.jpg" width="150" alt="Fatia de bolo caseiro de chocolate">
+                    <div class="product-info">
+                        <h4>Bolo Caseiro</h4>
+                        <p>Bolo caseiro de chocolate para adoçar o dia.</p>
+                        <p><strong>R$ 8,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/brownie.jpg" width="150" alt="Brownie de chocolate servido em um prato">
+                    <div class="product-info">
+                        <h4>Brownie</h4>
+                        <p>Brownie macio com sabor intenso de chocolate.</p>
+                        <p><strong>R$ 10,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/cookies.jpg" width="150" alt="Cookies com gotas de chocolate">
+                    <div class="product-info">
+                        <h4>Cookies</h4>
+                        <p>Cookies crocantes com gotas de chocolate.</p>
+                        <p><strong>R$ 9,00</strong></p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="product-category" aria-labelledby="titulo-doces-casa">
+                <h3 id="titulo-doces-casa">Doces da casa</h3>
+                <article>
+                    <img src="assets/images/cupcake-de-chocolate.jpg" width="150" alt="Cupcake de chocolate com cobertura e uma decoração de chocolate com símbolo de código">
+                    <div class="product-info">
+                        <h4>Cupcake de Chocolate</h4>
+                        <p>Bolo macio com cobertura de chocolate.</p>
+                        <p><strong>R$ 8,00</strong></p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/images/brigadeiro.jpg" width="150" alt="Brigadeiro coberto com granulado de chocolate e uma placa decorativa">
+                    <div class="product-info">
+                        <h4>Brigadeiro</h4>
+                        <p>Doce tradicional de chocolate com granulado.</p>
+                        <p><strong>R$ 4,00</strong></p>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <!-- ETAPA 07: Rodapé -->
+    <footer class="site-footer">
+        <section>
+            <h2>Sobre nós</h2>
+            <p>Somos uma cafeteria que conecta pessoas, café e tecnologia.</p>
+        </section>
+        <section>
+            <h2>Horário de atendimento</h2>
+            <p>Segunda a sábado, das 8h às 18h.</p>
+        </section>
+        <section>
+            <h2>Contato</h2>
+            <p>Fone: <strong>81 99999-0000</strong></p>
+            <address>Rua Recife, 32, Recife, Pernambuco - Brasil</address>
+        </section>
+        <div class="footer-bottom">
+            <p>Dev Café - Projeto educacional.</p>
+            <a href="index.html#inicio">Voltar ao início</a>
+        </div>
+    </footer>
+</body>
+</html>

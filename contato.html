@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Dev Café</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- ETAPA 01: Estrutura semântica da página -->
+
+    <!-- ETAPA 02: Cabeçalho e navegação -->
+    <header id="inicio" class="site-header">
+        <h1 class="visually-hidden">Dev Café</h1>
+        <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
+        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ETAPA 06: Formulário de contato -->
+        <section id="contato" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato">Fale conosco</h2>
+            <form>
+                <p>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </p>
+                <p>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="assunto">Assunto:</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="" selected disabled>Selecione um assunto</option>
+                        <option value="cardapio">Dúvida sobre o cardápio</option>
+                        <option value="pedido">Pedido</option>
+                        <option value="sugestao">Elogio ou sugestão</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" required></textarea>
+                </p>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ETAPA 07: Rodapé -->
+    <footer class="site-footer">
+        <section>
+            <h2>Sobre nós</h2>
+            <p>Somos uma cafeteria que conecta pessoas, café e tecnologia.</p>
+        </section>
+        <section>
+            <h2>Horário de atendimento</h2>
+            <p>Segunda a sábado, das 8h às 18h.</p>
+        </section>
+        <section>
+            <h2>Contato</h2>
+            <p>Fone: <strong>81 99999-0000</strong></p>
+            <address>Rua Recife, 32, Recife, Pernambuco - Brasil</address>
+        </section>
+        <div class="footer-bottom">
+            <p>Dev Café - Projeto educacional.</p>
+            <a href="index.html#inicio">Voltar ao início</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -3,136 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dev Café</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-        }
-
-        .site-header {
-            margin: -8px -8px 0;
-            padding: 8px 16px;
-            background-color: #5a3219;
-            color: #fff;
-        }
-
-        .brand-logo {
-            display: block;
-            width: 210px;
-            height: 120px;
-            object-fit: cover;
-            object-position: center;
-        }
-
-        h1 {
-            display: flex;
-            justify-content: center;
-            margin-bottom: -25px;
-            line-height: 0;
-        }
-
-        .tagline {
-            font-size: 20px;
-            font-weight: bold;
-            margin-top: 0;
-            text-align: center;
-        }
-
-        .menu-items {
-            list-style: none;
-            padding: 0;
-        }
-
-        .menu-items li {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-
-        .menu-items li:not(:last-child) {
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 12px;
-        }
-
-        .menu-items img {
-            width: 90px;
-            height: 90px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .site-footer {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 24px;
-            margin: 32px -8px -8px;
-            padding: 24px 16px;
-            background-color: #5a3219;
-            color: #fff;
-            font-size: 14px;
-        }
-
-        .site-footer section {
-            min-width: 0;
-        }
-
-        .site-footer h2 {
-            margin-top: 0;
-            font-size: 18px;
-        }
-
-        @media (max-width: 700px) {
-            .site-footer {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <title>Início | Dev Café</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <h1><img class="brand-logo" src="imagem/logo devcafe_branco.png" alt="Logo Dev Café branca com uma xícara e símbolos de programação"></h1>
-        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
-    </header>
-    <br>
-    <br>
-    <hr>
+    <!-- ETAPA 01: Estrutura semântica da página -->
 
-    <h2>Nosso cardápio</h2>
-    <h3>Bebidas</h3>
-    <ul class="menu-items">
-        <li><img src="imagem/C Puro (café expresso).png" alt="Café puro em uma xícara"><span>C Puro (café expresso) - R$ 6,00</span></li>
-        <li><img src="imagem/Python Cappuccino.png" alt="Cappuccino com símbolo Python"><span>Python Cappuccino - R$ 12,00</span></li>
-        <li><img src="imagem/Java quente.png" alt="Café com símbolo Java"><span>Java Quente - R$ 14,00</span></li>
-    </ul>
-    <h3>Comidas</h3>
-    <ul class="menu-items">
-        <li><img src="imagem/Gemini_Generated_Image_a05mmea05mmea05m (2).png" alt="Pães de queijo em uma cesta"><span>Pão de Queijo - R$ 5,00</span></li>
-        <li><img src="imagem/Croissant.png" alt="Croissant"><span>Croissant - R$ 10,00</span></li>
-        <li><img src="imagem/Torta Salgada.png" alt="Fatia de torta salgada"><span>Torta Salgada - R$ 9,00</span></li>
-    </ul>
-    <h3>Sobremesas</h3>
-    <ul class="menu-items">
-        <li><img src="imagem/Torta.png" alt="Bolo de chocolate"><span>Bolo Caseiro - R$ 8,00</span></li>
-        <li><img src="imagem/Brownie.png" alt="Brownie de chocolate"><span>Brownie - R$ 10,00</span></li>
-        <li><img src="imagem/Cookies.png" alt="Cookies com gotas de chocolate"><span>Cookies - R$ 9,00</span></li>
-    </ul>
-    <br>
-    <hr>
+    <!-- ETAPA 02: Cabeçalho e navegação -->
+    <header id="inicio" class="site-header">
+        <h1 class="visually-hidden">Dev Café</h1>
+        <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
+        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
+        <nav class="site-nav" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html#inicio" aria-current="page">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ETAPA 03: Apresentação e início do conteúdo principal -->
+        <section aria-labelledby="boas-vindas">
+            <h2 id="boas-vindas">Seu café, sua melhor pausa!</h2>
+            <p>Uma cafeteria para quem ama tecnologia.</p>
+        </section>
+
+        <figure class="home-hero">
+            <img src="assets/images/devcafetech.jpeg" alt="Interior do Dev Café com balcão, plantas, mesas e clientes trabalhando em computadores">
+        </figure>
+
+        <aside class="daily-promo" aria-labelledby="titulo-promocao">
+            <h2 id="titulo-promocao">Promoção do dia</h2>
+            <p>Combo do dia: Cappuccino + Cupcake de Chocolate por <strong>R$ 18,00</strong>.</p>
+            <p><a class="pill-button" href="cardapio.html">Confira o cardápio</a></p>
+        </aside>
+    </main>
+
+    <!-- ETAPA 07: Rodapé -->
     <footer class="site-footer">
         <section>
             <h2>Sobre nós</h2>
-            <p>Somos uma cafeteria apaixonada por tecnologia</p>
+            <p>Somos uma cafeteria que conecta pessoas, café e tecnologia.</p>
         </section>
         <section>
             <h2>Horário de atendimento</h2>
-            <p>Segunda a sábado, das 8h às 18h</p>
+            <p>Segunda a sábado, das 8h às 18h.</p>
         </section>
         <section>
             <h2>Contato</h2>
             <p>Fone: <strong>81 99999-0000</strong></p>
             <address>Rua Recife, 32, Recife, Pernambuco - Brasil</address>
         </section>
+        <div class="footer-bottom">
+            <p>Dev Café - Projeto educacional.</p>
+            <a href="index.html#inicio">Voltar ao início</a>
+        </div>
     </footer>
 </body>
 </html>
