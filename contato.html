@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato | Dev Café</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -13,21 +14,21 @@
     <header id="inicio" class="site-header">
         <h1 class="visually-hidden">Dev Café</h1>
         <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
-        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
         <nav class="site-nav" aria-label="Navegação principal">
             <ul>
-                <li><a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a></li>
+                <li><a href="index.html#inicio">Início</a></li>
                 <li><a href="cardapio.html">Cardápio</a></li>
                 <li><a href="sobre.html">Sobre nós</a></li>
                 <li><a href="contato.html" aria-current="page">Contato</a></li>
             </ul>
         </nav>
+        <a class="reserve-button" href="contato.html#contato">Reservar mesa</a>
     </header>
 
     <main>
         <!-- ETAPA 06: Formulário de contato -->
         <section id="contato" aria-labelledby="titulo-contato">
-            <h2 id="titulo-contato">Fale conosco</h2>
+            <h2 id="titulo-contato" class="menu-title"><span>Fale</span> <span class="menu-title-highlight">conosco</span></h2>
             <form>
                 <p>
                     <label for="nome">Nome:</label>
@@ -43,6 +44,7 @@
                         <option value="" selected disabled>Selecione um assunto</option>
                         <option value="cardapio">Dúvida sobre o cardápio</option>
                         <option value="pedido">Pedido</option>
+                        <option value="reserva">Reserva de mesa</option>
                         <option value="sugestao">Elogio ou sugestão</option>
                         <option value="outro">Outro</option>
                     </select>
@@ -75,8 +77,11 @@
             <address>Rua da Inovação, 404 — Polo Tecnológico</address>
         </section>
         <div class="footer-bottom">
-            <p>Dev Café - Projeto educacional.</p>
-            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a>
+            <div class="footer-brand">
+                <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                <p>&copy; 2026 Dev Café — Projeto educacional.</p>
+            </div>
+            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Página inicial</span></a>
         </div>
     </footer>
 </body>

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cardápio | Dev Café</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -13,24 +14,24 @@
     <header id="inicio" class="site-header">
         <h1 class="visually-hidden">Dev Café</h1>
         <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
-        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
         <nav class="site-nav" aria-label="Navegação principal">
             <ul>
-                <li><a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a></li>
+                <li><a href="index.html#inicio">Início</a></li>
                 <li><a href="cardapio.html" aria-current="page">Cardápio</a></li>
                 <li><a href="sobre.html">Sobre nós</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
+        <a class="reserve-button" href="contato.html#contato">Reservar mesa</a>
     </header>
 
     <main>
         <!-- ETAPA 04: Categorias e cards de produtos -->
         <section id="cardapio" aria-labelledby="titulo-cardapio">
-            <h2 id="titulo-cardapio">Nosso cardápio</h2>
+            <h2 id="titulo-cardapio" class="menu-title"><span>Nosso</span> <span class="menu-title-highlight">Cardápio</span></h2>
 
             <section class="product-category" aria-labelledby="titulo-bebidas">
-                <h3 id="titulo-bebidas"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M3 22h18"/><path d="M8 3v2m5-2v2"/></svg>Bebidas</h3>
+                <h3 id="titulo-bebidas"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M3 22h18"/><path d="M8 3v2m5-2v2"/></svg><span class="category-title-highlight">Bebidas</span></h3>
                 <article>
                     <img src="assets/images/espresso-c-puro.png" width="150" alt="Xícara de café espresso C Puro com símbolo do Java">
                     <div class="product-info">
@@ -58,7 +59,7 @@
             </section>
 
             <section class="product-category" aria-labelledby="titulo-comidas-sobremesas">
-                <h3 id="titulo-comidas-sobremesas"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14" cy="12" r="7"/><path d="M3 4v7m3-7v7M3 8h3m-1.5 3v9M21 4v16m0-16c-2 2-3 5-3 8h3"/></svg>Comidas e Sobremesas</h3>
+                <h3 id="titulo-comidas-sobremesas"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14" cy="12" r="7"/><path d="M3 4v7m3-7v7M3 8h3m-1.5 3v9M21 4v16m0-16c-2 2-3 5-3 8h3"/></svg><span>Comidas e <span class="category-title-highlight">Sobremesas</span></span></h3>
                 <article>
                     <img src="assets/images/pao-de-queijo.png" width="150" alt="Pães de queijo dourados servidos em uma cesta">
                     <div class="product-info">
@@ -110,7 +111,7 @@
             </section>
 
             <section class="product-category" aria-labelledby="titulo-doces-casa">
-                <h3 id="titulo-doces-casa"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 11h14l-1.5 10h-11L5 11Z"/><path d="M5 11a3 3 0 0 1 0-6 3.5 3.5 0 0 1 7 0 3.5 3.5 0 0 1 7 0 3 3 0 0 1 0 6"/><path d="M9 15h.01M15 17h.01"/></svg>Doces da casa</h3>
+                <h3 id="titulo-doces-casa"><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 11h14l-1.5 10h-11L5 11Z"/><path d="M5 11a3 3 0 0 1 0-6 3.5 3.5 0 0 1 7 0 3.5 3.5 0 0 1 7 0 3 3 0 0 1 0 6"/><path d="M9 15h.01M15 17h.01"/></svg><span>Doces da <span class="category-title-highlight">casa</span></span></h3>
                 <article>
                     <img src="assets/images/cupcake-de-chocolate.png" width="150" alt="Cupcake de chocolate com cobertura e uma decoração de chocolate com símbolo de código">
                     <div class="product-info">
@@ -150,8 +151,11 @@
             <address>Rua da Inovação, 404 — Polo Tecnológico</address>
         </section>
         <div class="footer-bottom">
-            <p>Dev Café - Projeto educacional.</p>
-            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a>
+            <div class="footer-brand">
+                <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                <p>&copy; 2026 Dev Café — Projeto educacional.</p>
+            </div>
+            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Página inicial</span></a>
         </div>
     </footer>
 </body>

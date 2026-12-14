@@ -4,31 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Início | Dev Café</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="home-page">
     <!-- ETAPA 01: Estrutura semântica da página -->
 
     <!-- ETAPA 02: Cabeçalho e navegação -->
     <header id="inicio" class="site-header">
         <h1 class="visually-hidden">Dev Café</h1>
         <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
-        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
         <nav class="site-nav" aria-label="Navegação principal">
             <ul>
-                <li><a href="index.html#inicio" aria-current="page"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a></li>
+                <li><a href="index.html#inicio" aria-current="page">Início</a></li>
                 <li><a href="cardapio.html">Cardápio</a></li>
                 <li><a href="sobre.html">Sobre nós</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
+        <a class="reserve-button" href="contato.html#contato">Reservar mesa</a>
     </header>
 
     <main>
         <!-- ETAPA 03: Apresentação e início do conteúdo principal -->
         <section aria-labelledby="boas-vindas">
-            <h2 id="boas-vindas">Seu café, sua melhor pausa!</h2>
-            <p>Uma cafeteria para quem ama tecnologia.</p>
+            <h2 id="boas-vindas" class="home-title"><span>Onde linhas de código encontram</span> <span class="home-title-highlight">café especial.</span></h2>
         </section>
 
         <figure class="home-hero">
@@ -36,9 +36,19 @@
         </figure>
 
         <aside class="daily-promo" aria-labelledby="titulo-promocao">
-            <h2 id="titulo-promocao">Promoção do dia</h2>
-            <p>Combo do dia: Cappuccino + Cupcake de Chocolate por <strong>R$ 18,00</strong>.</p>
-            <p><a class="pill-button" href="cardapio.html">Confira o cardápio</a></p>
+            <h2 id="titulo-promocao"><span class="menu-title-highlight">Promoção</span> do dia</h2>
+            <div class="promo-offer">
+                <img class="promo-image" src="assets/images/combo-promocao.png" alt="Cappuccino cremoso e cupcake de chocolate servidos juntos">
+                <div class="promo-copy">
+                    <p class="promo-description">Cappuccino cremoso + Cupcake de Chocolate</p>
+                    <p class="promo-subtitle">A combinação perfeita para uma pausa mais gostosa.</p>
+                </div>
+                <div class="promo-price">
+                    <span>Combo por</span>
+                    <strong>R$ 18,00</strong>
+                </div>
+                <p class="promo-cta"><button class="pill-button" id="open-promo-dialog" type="button" aria-haspopup="dialog" aria-controls="promo-dialog">Confira a promoção</button></p>
+            </div>
         </aside>
     </main>
 
@@ -61,9 +71,23 @@
             <address>Rua da Inovação, 404 — Polo Tecnológico</address>
         </section>
         <div class="footer-bottom">
-            <p>Dev Café - Projeto educacional.</p>
-            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a>
+            <div class="footer-brand">
+                <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                <p>&copy; 2026 Dev Café — Projeto educacional.</p>
+            </div>
+            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Página inicial</span></a>
         </div>
     </footer>
+    <dialog class="promo-dialog" id="promo-dialog" aria-labelledby="promo-dialog-title" aria-describedby="promo-dialog-description">
+        <div class="promo-dialog-header">
+            <div>
+                <h2 id="promo-dialog-title">O Combo do Dev</h2>
+                <p id="promo-dialog-description">Cappuccino cremoso + Cupcake de Chocolate</p>
+            </div>
+            <button class="promo-dialog-close" id="close-promo-dialog" type="button" aria-label="Fechar promoção">&times;</button>
+        </div>
+        <img src="imagem/promo%C3%A7%C3%A3o.jpeg" width="876" height="1168" alt="Cartaz do Combo do Dev com cappuccino cremoso e cupcake de chocolate" loading="lazy" decoding="async">
+    </dialog>
+    <script src="assets/js/promotion-dialog.js" defer></script>
 </body>
 </html>

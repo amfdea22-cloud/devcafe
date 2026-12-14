@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre nós | Dev Café</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -13,23 +14,23 @@
     <header id="inicio" class="site-header">
         <h1 class="visually-hidden">Dev Café</h1>
         <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
-        <p class="tagline">Uma pausa para quem ama café e tecnologia.</p>
         <nav class="site-nav" aria-label="Navegação principal">
             <ul>
-                <li><a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a></li>
+                <li><a href="index.html#inicio">Início</a></li>
                 <li><a href="cardapio.html">Cardápio</a></li>
                 <li><a href="sobre.html" aria-current="page">Sobre nós</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
+        <a class="reserve-button" href="contato.html#contato">Reservar mesa</a>
     </header>
 
     <main>
         <!-- ETAPA 05: Seção Sobre nós -->
         <section id="sobre" aria-labelledby="titulo-sobre">
-            <h2 id="titulo-sobre">Sobre nós</h2>
+            <h2 id="titulo-sobre" class="menu-title"><span>Sobre</span> <span class="menu-title-highlight">nós</span></h2>
             <h3>Onde linhas de código encontram café especial.</h3>
-            <p>Uma cafeteria projetada para desenvolvedores, designers e criadores. Grãos de torra artesanal, fibra dedicada de 2 Gbps, monitores externos e tomadas USB-C PD 100W em cada mesa.</p>
+            <p>Uma cafeteria projetada para desenvolvedores, designers e criadores. Grãos de torra artesanal, fibra dedicada de 2 Gbps, monitores externos e tomadas USB-C PD 100W em cada mesa. Uma cafeteria para quem ama tecnologia.</p>
             <h3>Horário de funcionamento</h3>
             <p>Segunda a sábado, das 7h às 11h.</p>
         </section>
@@ -54,8 +55,11 @@
             <address>Rua da Inovação, 404 — Polo Tecnológico</address>
         </section>
         <div class="footer-bottom">
-            <p>Dev Café - Projeto educacional.</p>
-            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Início</span></a>
+            <div class="footer-brand">
+                <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                <p>&copy; 2026 Dev Café — Projeto educacional.</p>
+            </div>
+            <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Página inicial</span></a>
         </div>
     </footer>
 </body>
