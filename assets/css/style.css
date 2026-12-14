@@ -152,11 +152,12 @@ body {
     align-items: center;
     justify-content: center;
     margin-left: auto;
-    padding: 10px 16px;
+    padding: 8px 12px;
     border: 1px solid #e6a23c;
     border-radius: 6px;
     background-color: #e6a23c;
     color: #3e2113;
+    font-size: 0.9rem;
     font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
@@ -452,6 +453,10 @@ form button {
     text-align: right;
 }
 
+.daily-promo .promo-actions {
+    display: contents;
+}
+
 .daily-promo .promo-price span {
     color: #fff8f0;
     font-size: 0.875rem;
@@ -510,7 +515,7 @@ form button {
 @media (max-width: 560px) {
     .daily-promo .promo-offer {
         grid-template-columns: clamp(72px, 22vw, 88px) minmax(0, 1fr);
-        grid-template-rows: auto auto auto;
+        grid-template-rows: auto auto;
         align-items: center;
         gap: 12px;
     }
@@ -539,21 +544,58 @@ form button {
     }
 
     .daily-promo .promo-price strong {
-        font-size: 1.75rem;
+        font-size: 1.5rem;
+    }
+
+    .daily-promo .promo-actions {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        min-width: 0;
+        padding-top: 8px;
+        border-top: 1px solid var(--accent-line);
     }
 
     .daily-promo .promo-price {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        align-items: flex-end;
-        padding: 8px 8px 0 0;
-        border-top: 1px solid var(--accent-line);
-        border-left: 0;
+        grid-column: auto;
+        grid-row: auto;
+        align-items: flex-start;
+        gap: 2px;
+        min-width: 0;
+        padding: 0;
+        border: 0;
+        text-align: left;
+    }
+
+    .daily-promo .promo-price span {
+        font-size: 0.75rem;
     }
 
     .daily-promo .promo-cta {
-        grid-column: 1 / -1;
-        grid-row: 3;
+        grid-column: auto;
+        grid-row: auto;
+        flex: 0 0 auto;
+    }
+
+    .daily-promo .promo-cta .pill-button {
+        padding: 7px 10px;
+        font-size: 0.8rem;
+    }
+
+}
+
+@media (max-width: 360px) {
+    .daily-promo .promo-cta .pill-button {
+        box-sizing: border-box;
+        width: 126px;
+        padding: 6px 8px;
+        font-size: 0.7rem;
+        line-height: 1.2;
+        white-space: normal;
+        text-align: center;
     }
 }
 
@@ -565,13 +607,14 @@ form button {
 .daily-promo .pill-button {
     display: inline-flex;
     align-items: center;
-    padding: 10px 20px;
+    padding: 8px 14px;
     border: 0;
     border-radius: 9999px;
     background-color: var(--promo-accent);
     color: #3e2113;
     font: inherit;
     font-weight: 700;
+    font-size: 0.9rem;
     cursor: pointer;
     text-decoration: none;
     white-space: nowrap;
@@ -733,22 +776,27 @@ form button {
 @media (max-width: 760px) {
     .site-header {
         position: static;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        gap: 8px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-rows: auto auto;
+        align-items: center;
+        gap: 8px 12px;
         padding: 8px 16px 16px;
         text-align: left;
     }
 
     .brand-logo {
-        width: 190px;
-        height: 110px;
+        grid-column: 1;
+        grid-row: 1;
+        width: min(170px, 42vw);
+        height: clamp(78px, 24vw, 100px);
         margin: 0;
     }
 
     .site-nav {
         position: static;
+        grid-column: 1 / -1;
+        grid-row: 2;
         width: 100%;
         transform: none;
     }
@@ -759,12 +807,29 @@ form button {
     }
 
     .site-nav a {
-        padding: 8px 12px;
+        padding: 8px 4px;
     }
 
     .reserve-button {
-        align-self: flex-end;
+        grid-column: 2;
+        grid-row: 1;
+        align-self: center;
         margin-left: 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .site-nav ul {
+        gap: 4px;
+    }
+
+    .site-nav a {
+        font-size: 0.875rem;
+    }
+
+    .reserve-button {
+        padding: 7px 8px;
+        font-size: 0.8rem;
     }
 }
 
