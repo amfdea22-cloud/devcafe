@@ -61,6 +61,17 @@ body {
     border: 0;
 }
 
+.brand-logo-link {
+    display: inline-flex;
+    flex: 0 0 auto;
+}
+
+.brand-logo-link:focus-visible {
+    border-radius: 4px;
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 .brand-logo {
     display: block;
     flex: 0 0 auto;
@@ -367,6 +378,143 @@ form button {
     transform: scale(1.035);
 }
 
+.menu-carousel {
+    margin: 48px 0;
+}
+
+.menu-carousel > .menu-title {
+    margin-bottom: 20px;
+}
+
+.menu-carousel-viewport {
+    overflow: hidden;
+    border: 1px solid var(--accent-line);
+    border-radius: 12px;
+    background-color: #3e2113;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 24%);
+}
+
+.menu-carousel-track {
+    display: flex;
+    transition: transform 450ms ease;
+}
+
+.menu-carousel-slide {
+    display: grid;
+    flex: 0 0 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    align-items: center;
+    min-width: 0;
+}
+
+.menu-carousel-slide > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.menu-carousel-copy {
+    padding: clamp(20px, 4vw, 48px);
+}
+
+.menu-carousel-kicker {
+    margin: 0 0 8px;
+    color: #ffdf32;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.menu-carousel-copy h3 {
+    margin: 0 0 12px;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.menu-carousel-copy > p:last-child {
+    margin: 0;
+    color: #e4d4c7;
+    line-height: 1.6;
+}
+
+.menu-carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.menu-carousel-arrow,
+.menu-carousel-toggle,
+.menu-carousel-dot {
+    border: 1px solid var(--accent-line);
+    background: #3e2113;
+    color: #fff;
+    cursor: pointer;
+}
+
+.menu-carousel-arrow,
+.menu-carousel-toggle {
+    min-height: 40px;
+    border-radius: 999px;
+    font: inherit;
+}
+
+.menu-carousel-arrow {
+    width: 40px;
+    font-size: 1.25rem;
+}
+
+.menu-carousel-toggle {
+    padding: 0 14px;
+}
+
+.menu-carousel-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu-carousel-dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border-radius: 50%;
+}
+
+.menu-carousel-dot[aria-current="true"] {
+    border-color: #ffdf32;
+    background: #ffdf32;
+}
+
+.menu-carousel-arrow:hover,
+.menu-carousel-toggle:hover,
+.menu-carousel-dot:hover,
+.menu-carousel-arrow:focus-visible,
+.menu-carousel-toggle:focus-visible,
+.menu-carousel-dot:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.menu-carousel-link {
+    margin: 16px 0 0;
+    text-align: center;
+}
+
+.menu-carousel-link a {
+    color: #ffdf32;
+    font-weight: 700;
+}
+
+.menu-carousel-link a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 @keyframes home-hero-enter {
     from {
         opacity: 0;
@@ -483,6 +631,14 @@ form button {
 }
 
 @media (max-width: 760px) {
+    .menu-carousel-slide {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-carousel-copy {
+        padding: 20px;
+    }
+
     .daily-promo .promo-offer {
         grid-template-columns: minmax(0, 1fr) auto;
         grid-template-rows: auto auto auto;
@@ -754,6 +910,16 @@ form button {
     gap: 12px;
 }
 
+.footer-logo-link {
+    display: inline-flex;
+}
+
+.footer-logo-link:focus-visible {
+    border-radius: 4px;
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 .footer-logo {
     display: block;
     width: 96px;
@@ -785,9 +951,12 @@ form button {
         text-align: left;
     }
 
-    .brand-logo {
+    .brand-logo-link {
         grid-column: 1;
         grid-row: 1;
+    }
+
+    .brand-logo {
         width: min(170px, 42vw);
         height: clamp(78px, 24vw, 100px);
         margin: 0;
@@ -861,6 +1030,10 @@ form button {
 
     .home-hero:hover img {
         transform: none;
+    }
+
+    .menu-carousel-track {
+        transition: none;
     }
 
     .product-category article {

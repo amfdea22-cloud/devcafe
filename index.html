@@ -13,7 +13,9 @@
     <!-- ETAPA 02: Cabeçalho e navegação -->
     <header id="inicio" class="site-header">
         <h1 class="visually-hidden">Dev Café</h1>
-        <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
+        <a class="brand-logo-link" href="index.html#inicio" aria-label="Ir para a página inicial">
+            <img class="brand-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café com uma xícara e símbolos de programação">
+        </a>
         <nav class="site-nav" aria-label="Navegação principal">
             <ul>
                 <li><a href="index.html#inicio" aria-current="page">Início</a></li>
@@ -34,6 +36,76 @@
         <figure class="home-hero">
             <img src="assets/images/devcafetech.jpeg" alt="Interior do Dev Café com balcão, plantas, mesas e clientes trabalhando em computadores">
         </figure>
+
+        <section class="menu-carousel" id="destaques-cardapio" aria-labelledby="titulo-destaques" aria-roledescription="carrossel">
+            <h2 class="menu-title" id="titulo-destaques"><span>Destaques do</span> <span class="menu-title-highlight">cardápio</span></h2>
+            <div class="menu-carousel-viewport">
+                <div class="menu-carousel-track">
+                    <article class="menu-carousel-slide" aria-label="1 de 6">
+                        <img src="imagem/carrossel/Espresso%20DEV.jpeg" alt="Café espresso do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Bebidas</p>
+                            <h3>Espresso</h3>
+                            <p>Café intenso e aromático para dar energia ao seu dia.</p>
+                        </div>
+                    </article>
+                    <article class="menu-carousel-slide" aria-label="2 de 6">
+                        <img src="imagem/carrossel/Cafe%20coado%20DEV.jpeg" alt="Café coado do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Bebidas</p>
+                            <h3>Café coado</h3>
+                            <p>Um café fresquinho, preparado para acompanhar sua pausa.</p>
+                        </div>
+                    </article>
+                    <article class="menu-carousel-slide" aria-label="3 de 6">
+                        <img src="imagem/carrossel/Cappuccino%20DEV.jpeg" alt="Cappuccino cremoso do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Bebidas</p>
+                            <h3>Cappuccino</h3>
+                            <p>Café com leite e espuma cremosa para deixar o dia mais gostoso.</p>
+                        </div>
+                    </article>
+                    <article class="menu-carousel-slide" aria-label="4 de 6">
+                        <img src="imagem/carrossel/Cookies%20DEV.jpeg" alt="Cookies do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Doces</p>
+                            <h3>Cookies</h3>
+                            <p>Cookies crocantes com gotas de chocolate.</p>
+                        </div>
+                    </article>
+                    <article class="menu-carousel-slide" aria-label="5 de 6">
+                        <img src="imagem/carrossel/CupCake%20DEV.jpeg" alt="Cupcake de chocolate do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Doces</p>
+                            <h3>Cupcake de chocolate</h3>
+                            <p>Bolo macio com cobertura de chocolate para adoçar sua pausa.</p>
+                        </div>
+                    </article>
+                    <article class="menu-carousel-slide" aria-label="6 de 6">
+                        <img src="imagem/carrossel/Brigadeiro%20DEV.jpeg" alt="Brigadeiro do Dev Café" loading="lazy" decoding="async">
+                        <div class="menu-carousel-copy">
+                            <p class="menu-carousel-kicker">Doces</p>
+                            <h3>Brigadeiro</h3>
+                            <p>Doce tradicional de chocolate com granulado.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="menu-carousel-controls">
+                <button class="menu-carousel-arrow" type="button" data-carousel-previous aria-label="Opção anterior do cardápio">&larr;</button>
+                <div class="menu-carousel-dots" aria-label="Escolher opção do cardápio">
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Espresso" aria-current="true"></button>
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Café coado"></button>
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Cappuccino"></button>
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Cookies"></button>
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Cupcake de chocolate"></button>
+                    <button class="menu-carousel-dot" type="button" aria-label="Mostrar Brigadeiro"></button>
+                </div>
+                <button class="menu-carousel-arrow" type="button" data-carousel-next aria-label="Próxima opção do cardápio">&rarr;</button>
+                <button class="menu-carousel-toggle" type="button" data-carousel-toggle aria-pressed="false">Pausar</button>
+            </div>
+            <p class="menu-carousel-link"><a href="cardapio.html#cardapio">Ver cardápio completo</a></p>
+        </section>
 
         <aside class="daily-promo" aria-labelledby="titulo-promocao">
             <h2 id="titulo-promocao"><span class="menu-title-highlight">Promoção</span> do dia</h2>
@@ -74,7 +146,9 @@
         </section>
         <div class="footer-bottom">
             <div class="footer-brand">
-                <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                <a class="footer-logo-link" href="index.html#inicio" aria-label="Ir para a página inicial">
+                    <img class="footer-logo" src="assets/images/logo-devcafe-branco.png" alt="Logo Dev Café">
+                </a>
                 <p>&copy; 2026 Dev Café — Projeto educacional.</p>
             </div>
             <a href="index.html#inicio"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-7h6v7"/></svg><span>Página inicial</span></a>
@@ -90,6 +164,7 @@
         </div>
         <img src="imagem/promo%C3%A7%C3%A3o.jpeg" width="876" height="1168" alt="Cartaz do Combo do Dev com cappuccino cremoso e cupcake de chocolate" loading="lazy" decoding="async">
     </dialog>
+    <script src="assets/js/menu-carousel.js" defer></script>
     <script src="assets/js/promotion-dialog.js" defer></script>
 </body>
 </html>
